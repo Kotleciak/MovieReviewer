@@ -1,4 +1,4 @@
-namespace MovieReviewer.Models
+namespace MovieReviewer.ViewModels
 {
     public class ErrorViewModel
     {
