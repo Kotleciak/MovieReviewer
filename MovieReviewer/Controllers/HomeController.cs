@@ -1,6 +1,7 @@
 using Microsoft.AspNetCore.Mvc;
 using MovieReviewer.Models;
 using System.Diagnostics;
+using MovieReviewer.ViewModels;
 
 namespace MovieReviewer.Controllers
 {
