@@ -1,3 +1,6 @@
 <Solution>
+  <Project Path="MovieReviewer.E2ETests/MovieReviewer.E2ETests.csproj" Id="ccbc0d0a-759c-4074-a4e6-5a46a61fd286" />
+  <Project Path="MovieReviewer.IntegrationTests/MovieReviewer.IntegrationTests.csproj" Id="b044386b-d5b1-49bb-9861-79f625451831" />
+  <Project Path="MovieReviewer.UnitTests/MovieReviewer.UnitTests.csproj" Id="693df2fa-f9bf-47ca-9e6f-7deaec5993ec" />
   <Project Path="MovieReviewer/MovieReviewer.csproj" />
 </Solution>
