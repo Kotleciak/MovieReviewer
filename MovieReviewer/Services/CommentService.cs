@@ -4,7 +4,7 @@ using MovieReviewer.ViewModels;
 
 namespace MovieReviewer.Services
 {
-    public class CommentService
+    public class CommentService : ICommentService
     {
         public CommentDTO CreateComment(Comment comment)
         {

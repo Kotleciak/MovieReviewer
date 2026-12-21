@@ -6,6 +6,6 @@
         public string Text { get; set; }
         public decimal Rating { get; set; }
         public string NickName { get; set; }
-        public int ProfilePicture { get; set; }
+        public string ProfilePicture { get; set; }
     }
 }
