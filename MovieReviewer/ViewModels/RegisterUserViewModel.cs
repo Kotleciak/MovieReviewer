@@ -19,6 +19,10 @@ namespace MovieReviewer.ViewModels
         [StringLength(80, MinimumLength = 8)]
         [DataType(DataType.Password)]
         public string Password { get; set; }
+        [Required]
+        [StringLength(80, MinimumLength = 8)]
+        [DataType(DataType.Password)]
+        public string RepeatPassword { get; set; }
 
         [ImageDimensions(1024, 1024)]
         public IFormFile ProfilePicture { get; set; }

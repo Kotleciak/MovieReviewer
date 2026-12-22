@@ -5,8 +5,8 @@
         public string Title { get; set; }
         public decimal IMDB_Rating { get; set; }
         public decimal MovieReviewerRating { get; set; }
-        public int Poster { get; set; } // Do poprawy
-        public int Background { get; set; } // Do poprawy
+        public string Poster { get; set; }
+        public string Background { get; set; }
         public string Director { get; set; }
         public int YearOfProduction { get; set; }
         public string TrailerUrl { get; set; }
