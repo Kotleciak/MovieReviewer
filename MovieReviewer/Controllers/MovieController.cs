@@ -1,12 +1,14 @@
 ﻿using Microsoft.AspNetCore.Mvc;
+using MovieReviewer.ViewModels;
 
 namespace MovieReviewer.Controllers
 {
     public class MovieController : Controller
     {
-        public IActionResult Index()
+        [HttpGet]
+        public IActionResult GetMovie(string title)
         {
-            return View();
+            throw new NotImplementedException();
         }
     }
 }
